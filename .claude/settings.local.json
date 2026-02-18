@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(eas:*)",
+      "Bash(java:*)",
+      "Bash(npm install:*)",
+      "Bash(npx eas-cli:*)"
+    ]
+  }
+}
